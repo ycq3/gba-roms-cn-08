@@ -2,9 +2,299 @@
  "part": 8,
  "repo": "gba-roms-cn-08",
  "totalParts": 8,
- "count": 64,
- "totalBytes": 659523537,
+ "count": 93,
+ "totalBytes": 1006927788,
  "games": [
+  {
+   "id": "pokemon-ruby-cn",
+   "title": "口袋妖怪红宝石",
+   "file": "pokemon-ruby-cn.gba.zip",
+   "sortOrder": 1,
+   "sha256": "fc39a0aa07e6a1d12ed8c8d5ff69a7e49ba22bedfa7878c8d7410ae5b55e1361",
+   "size": 8465528,
+   "zipSize": 4704061,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/27/20261127-174534-cd0454fec27f.webp"
+  },
+  {
+   "id": "PocketMonstersEmerald",
+   "title": "口袋妖怪绿宝石",
+   "file": "PocketMonstersEmerald.zip",
+   "sortOrder": 2,
+   "sha256": "f0343cdf6f301d36bbcfb17dc54ffb2dbfc443d77bef18627e1d35bcbdb8f539",
+   "size": 33554432,
+   "zipSize": 7224075,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/27/20261127-174203-2d656e7e5d05.webp"
+  },
+  {
+   "id": "fire-emblem-the-sacred-stones",
+   "title": "火焰纹章：圣魔光石",
+   "file": "fire-emblem-the-sacred-stones.zip",
+   "sortOrder": 14,
+   "sha256": "4853c904c1c180f837678f3d0032dbbb86049bc710fb1993fb51bad8c49b1076",
+   "size": 17928212,
+   "zipSize": 10949397,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-110257-1864178e50d5.jpg"
+  },
+  {
+   "id": "dragon-ball-z-buus-fury",
+   "title": "龙珠Z：布欧的愤怒",
+   "file": "dragon-ball-z-buus-fury.zip",
+   "sortOrder": 16,
+   "sha256": "1fbf8e0e9389a4311c80e1a45c1a50486eb79a1f5bbb9ed4faa0ca34c9e3f13c",
+   "size": 9437184,
+   "zipSize": 6386643,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-110440-80f90db7b5a9.jpg"
+  },
+  {
+   "id": "golden-sun-the-lost-age",
+   "title": "黄金太阳：失落的时代",
+   "file": "golden-sun-the-lost-age.zip",
+   "sortOrder": 45,
+   "sha256": "ce68f01bcc410d6c8b4603833030e01060bbe6eed06bf97ac68666cb5b05d1db",
+   "size": 16777216,
+   "zipSize": 13229697,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-111847-79a5af547bde.webp"
+  },
+  {
+   "id": "fire-emblem-the-binding-blade",
+   "title": "火焰纹章 封印之剑",
+   "file": "fire-emblem-the-binding-blade.zip",
+   "sortOrder": 46,
+   "sha256": "2bec6cf136bdb20f60d48dc7fa1a28c7b27a04dabc40d78ea88e4e52260677db",
+   "size": 8388608,
+   "zipSize": 5774216,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-111952-7ac1991f8bf9.jpg"
+  },
+  {
+   "id": "pokemon-mirage-of-tales",
+   "title": "宝可梦：幻影传说",
+   "file": "pokemon-mirage-of-tales.zip",
+   "sortOrder": 59,
+   "sha256": "29edd8364475a12d9db3055e672a1e4b319abec6a0d29879fe812ba1a36c7c71",
+   "size": 33554432,
+   "zipSize": 17305722,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-133248-d3de61312e14.jpg"
+  },
+  {
+   "id": "pokemon-sovereign-of-the-skies",
+   "title": "宝可梦：苍穹主宰",
+   "file": "pokemon-sovereign-of-the-skies.zip",
+   "sortOrder": 60,
+   "sha256": "498e3760851030ec59dffb1cc58ff3d6cb8522788860f242504bc0d99c4903d6",
+   "size": 33554432,
+   "zipSize": 16794982,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-133456-7d7b1e81d728.jpg"
+  },
+  {
+   "id": "pokemon-gs-chronicles",
+   "title": "宝可梦 GS 编年史",
+   "file": "pokemon-gs-chronicles.zip",
+   "sortOrder": 62,
+   "sha256": "f3d835190db9c35c7c6b5e007c0414e7b858ed392b4801eae7ea976d400f657e",
+   "size": 33554432,
+   "zipSize": 16308188,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-133731-24f4431bbf26.png"
+  },
+  {
+   "id": "pokemon-unbound",
+   "title": "宝可梦：无界",
+   "file": "pokemon-unbound.zip",
+   "sortOrder": 64,
+   "sha256": "39fc3d51d9fccdccc5f349fe1b2fe8c3f6a8e4b848c3bfb2fb97dff55028ea9c",
+   "size": 33554432,
+   "zipSize": 19820043,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-112834-35fd154fb607.webp"
+  },
+  {
+   "id": "summon-night-craft-sword-monogatari-hajimari-no-ishi",
+   "title": "召唤之夜 铸剑物语3：起源之石",
+   "file": "summon-night-craft-sword-monogatari-hajimari-no-ishi.zip",
+   "sortOrder": 78,
+   "sha256": "f3f34669957c9b5398ea6e6fbc5fa1a1fda073caa43f0f10809c36aad17e6741",
+   "size": 33554432,
+   "zipSize": 20689495,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-113926-77d0fe24883a.jpg"
+  },
+  {
+   "id": "pokemon-nameless",
+   "title": "宝可梦 无名",
+   "file": "pokemon-nameless.zip",
+   "sortOrder": 89,
+   "sha256": "9141393e5182f85994d1f08ae5ac5aabac15de9286464f81387a1ff7d724ab3c",
+   "size": 33554432,
+   "zipSize": 9470857,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-134929-1732480f063d.png"
+  },
+  {
+   "id": "mother-3",
+   "title": "地球冒险3",
+   "file": "mother-3.zip",
+   "sortOrder": 99,
+   "sha256": "24be3d5fada24be263c7b11f25c29c59c6912612c712abdc403a54b1f1e7fa8e",
+   "size": 33554432,
+   "zipSize": 15507762,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-115023-f32d8363bd0a.jpg"
+  },
+  {
+   "id": "sword-of-mana",
+   "title": "新约 圣剑传说",
+   "file": "sword-of-mana.zip",
+   "sortOrder": 107,
+   "sha256": "d0b9b4b9be9e501d885b2473a86a8f3a8d14d723fa728e0ab55af3853f4ac84a",
+   "size": 16777216,
+   "zipSize": 8595007,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-115352-fd3f89d71105.jpg"
+  },
+  {
+   "id": "pokemon-elite-redux",
+   "title": "宝可梦 精英重制版",
+   "file": "pokemon-elite-redux.zip",
+   "sortOrder": 118,
+   "sha256": "799421bec0b4ae9b813a6bd77e86cb57853d3ec82f5a78c80dcce8ca5b05e76e",
+   "size": 33554432,
+   "zipSize": 19535223,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-140028-52a10f4ad8b1.webp"
+  },
+  {
+   "id": "kingdom-hearts-chain-of-memories",
+   "title": "王国之心：记忆之链",
+   "file": "kingdom-hearts-chain-of-memories.zip",
+   "sortOrder": 126,
+   "sha256": "ce32de15a5f912d4e2a20beccbc0df9fac826380a34e79dcc6c77de9fbeaaf8c",
+   "size": 33554432,
+   "zipSize": 16847789,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-120355-0f157a82170f.jpg"
+  },
+  {
+   "id": "gunstar-super-heroes",
+   "title": "超级火枪英雄",
+   "file": "gunstar-super-heroes.zip",
+   "sortOrder": 135,
+   "sha256": "38cd623021d04cdfc8227dec8185ade8f1ab9afba4ef58393f25786b1f445600",
+   "size": 8388608,
+   "zipSize": 5194910,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-121320-d9f48844fbbe.jpg"
+  },
+  {
+   "id": "sangokushi-eiketsuden",
+   "title": "三国志英杰传",
+   "file": "sangokushi-eiketsuden.zip",
+   "sortOrder": 146,
+   "sha256": "752824f37c6f209a59c65b3e073bb9359b5149d0113dd2e5e4740464f6e70325",
+   "size": 4194304,
+   "zipSize": 2660717,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-151652-b1d3f351d498.jpg"
+  },
+  {
+   "id": "sangokushi-koumeiden",
+   "title": "三国志孔明传",
+   "file": "sangokushi-koumeiden.zip",
+   "sortOrder": 147,
+   "sha256": "e3f09c1597c0328558519de373956aa8439f901e10084eba1ac8dfdf4238784d",
+   "size": 8388608,
+   "zipSize": 3470692,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/11/30/20261130-151707-af6e343c3e4e.jpg"
+  },
+  {
+   "id": "yggdra-union-well-never-fight-alone",
+   "title": "圣剑同盟：永不独战",
+   "file": "yggdra-union-well-never-fight-alone.zip",
+   "sortOrder": 154,
+   "sha256": "bcb18b53c8bf8e30777941fee9733ab90be14f7b606b31eddeb601ce0ae2897d",
+   "size": 33554432,
+   "zipSize": 18041821,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-103120-72837acbf555.png"
+  },
+  {
+   "id": "tetris-worlds",
+   "title": "俄罗斯方块世界",
+   "file": "tetris-worlds.zip",
+   "sortOrder": 166,
+   "sha256": "87a857dee5dfb5d48c706abbc103fa148461abc58833c8336cf11f21bcf5ed2a",
+   "size": 4194304,
+   "zipSize": 1682029,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-104046-f5b597fb2582.webp"
+  },
+  {
+   "id": "mother-1-plus-2",
+   "title": "地球冒险1+2",
+   "file": "mother-1-plus-2.zip",
+   "sortOrder": 170,
+   "sha256": "eec2fe1e4412f9d98c45366c4f921918d89e7dd4eec3f811b070fdf4a1c8bd81",
+   "size": 16777216,
+   "zipSize": 4048643,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-104116-d98672985073.webp"
+  },
+  {
+   "id": "pokemon-crossroads",
+   "title": "宝可梦：十字路口",
+   "file": "pokemon-crossroads.zip",
+   "sortOrder": 171,
+   "sha256": "2358fb63d51627c657bc897d5a12c01c2a63f5c80fa9f10654c11ede0f87f17a",
+   "size": 33554432,
+   "zipSize": 17974438,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-104152-8fd11f9973ea.webp"
+  },
+  {
+   "id": "pokemon-too-many-types-2",
+   "title": "宝可梦：属性太多了2",
+   "file": "pokemon-too-many-types-2.zip",
+   "sortOrder": 173,
+   "sha256": "7bb7df60a2ed3fb6a4ee39021167458bf445d593ead97949599f1dbf5ce39122",
+   "size": 33554432,
+   "zipSize": 19826279,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-104555-242f7631f42b.webp"
+  },
+  {
+   "id": "pokemon-inclement-emerald",
+   "title": "宝可梦：险峻绿宝石",
+   "file": "pokemon-inclement-emerald.zip",
+   "sortOrder": 178,
+   "sha256": "9623d05908aa5ea086535c6830a69bb3fcfe9bfd1b017e0101352e520587571a",
+   "size": 33554432,
+   "zipSize": 17908057,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-105224-608c9b85607a.webp"
+  },
+  {
+   "id": "gensou-suikoden-card-stories",
+   "title": "幻想水浒传：卡牌故事",
+   "file": "gensou-suikoden-card-stories.zip",
+   "sortOrder": 181,
+   "sha256": "ac42a698e17425528b6e85c48d357e15613bfe3260136ba6679614aea7c404f3",
+   "size": 4194304,
+   "zipSize": 1760670,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-105635-aa37c19126c0.webp"
+  },
+  {
+   "id": "happy-feet",
+   "title": "快乐的大脚",
+   "file": "happy-feet.zip",
+   "sortOrder": 182,
+   "sha256": "4185b6791dc36ae7c3f8e0222c3e2377457d6ac109c0f44d38778604145d0960",
+   "size": 33554432,
+   "zipSize": 23163346,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-105652-5de437b11805.webp"
+  },
+  {
+   "id": "mega-man-battle-network-4-blue-moon",
+   "title": "洛克人EXE 4：蓝月亮",
+   "file": "mega-man-battle-network-4-blue-moon.zip",
+   "sortOrder": 186,
+   "sha256": "63ea187c792f4bfcd077f92c3a509fa09ed422993aee9480c39dfdf6a561c5c1",
+   "size": 8388608,
+   "zipSize": 4346436,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-105956-45ecfa3bc335.webp"
+  },
+  {
+   "id": "fire-emblem-cerulean-crescent",
+   "title": "火焰纹章：蔚蓝新月",
+   "file": "fire-emblem-cerulean-crescent.zip",
+   "sortOrder": 193,
+   "sha256": "f4fa7c975891710b2a2cb7d1cd69e222f89fecfe00e53e2152c119f51a543481",
+   "size": 32789028,
+   "zipSize": 18183056,
+   "coverUrl": "https://api.pipiqiang.cn/gba/image/2026/12/01/20261201-110250-825f766ecd68.webp"
+  },
   {
    "id": "kou-dai-yao-guai-ju-zi-qun-dao-v50-han-hua-ban",
    "title": "口袋妖怪 橘子群岛V5.0汉化版（简体中文）",
